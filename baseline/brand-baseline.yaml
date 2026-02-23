@@ -1,0 +1,28 @@
+brand: "Your Brand"
+version: "1.0.0"
+
+visual:
+  primary_colors: ["#1A1A1A", "#4A6CF7", "#FFFFFF"]
+  secondary_colors: ["#F3F4F6", "#10B981"]
+  forbidden_colors: []
+  primary_font: "Inter"
+  secondary_font: "Inter"
+  min_heading_size: 24
+  max_body_size: 16
+
+tone:
+  formality: 0.5          # 0 = very casual, 1 = very formal
+  warmth: 0.7             # 0 = cold/clinical, 1 = warm/friendly
+  urgency: 0.1            # 0 = relaxed, 1 = urgent
+  humor: 0.2              # 0 = never funny, 1 = always funny
+  forbidden_tones: ["sarcastic", "condescending", "desperate"]
+
+layout:
+  min_whitespace_ratio: 0.3
+  max_content_density: 0.7
+  preferred_alignment: "left"
+
+cta:
+  preferred_verbs: ["Start", "Try", "Explore", "Learn", "Build"]
+  forbidden_verbs: ["HURRY", "ACT NOW", "BUY", "CLICK HERE"]
+  max_urgency: 0.3
